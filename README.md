@@ -10,6 +10,12 @@ export API_KEY=${YOUR_LLM_GATEWAY_API_KEY}
 export MODEL_NAME=${YOUR_LLM_MODEL_NAME}
 export REASONING_EFFORT=high
 
+# Windows PowerShell (uncomment the four lines below and replace placeholders):
+# $env:BASE_URL = "YOUR_LLM_GATEWAY_URL"
+# $env:API_KEY = "YOUR_LLM_GATEWAY_API_KEY"
+# $env:MODEL_NAME = "gpt-6-astra"
+# $env:REASONING_EFFORT = "high"
+
 python core/backends.py "Introduce yourself"
 ```
 
